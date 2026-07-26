@@ -116,6 +116,7 @@ export const PROJECTS = [
     desc: "AgriTrack gives municipal agriculture offices a single platform to register farms, track crop production, and report data to the Department of Agriculture replacing paper-based records with live dashboards and exportable reports. Built with Flutter for web, Android, and Windows.",
     tags: ["Municipal-level", "DA-compliant", "Barangay mapping", "Multi-crop", "Flutter", "Cross-platform", "Node.js"],
     viewType: "desktop",
+    thumbnail:"https://res.cloudinary.com/dk41ykxsq/image/upload/v1785054184/ChatGPT_Image_Jul_26_2026_02_15_40_PM_urulha.png",
     demo: "https://agritracklp.vercel.app/",
     github: "https://github.com/CyrusUmali/Agritrack_",
     landingImage: "https://res.cloudinary.com/dk41ykxsq/image/upload/v1784478183/Screenshot_867_t9e0dc.png",
@@ -203,6 +204,7 @@ export const PROJECTS = [
     desc: "CodeBorn is a 2D RPG game built with RPG Game Maker for a school project. Players fight digital mobs and solve coding problems to progress blending turn-based combat with programming challenges that teach logic, syntax, and problem-solving.",
     tags: ["2D RPG", "School project", "Coding combat", "Turn-based", "Educational"],
     viewType: "desktop",
+    thumbnail:"https://res.cloudinary.com/dk41ykxsq/image/upload/v1785054159/ChatGPT_Image_Jul_26_2026_03_04_10_PM_zbccbp.png",
     github: "https://github.com/CyrusUmali/Codeborn-Web-D",
     slides: [
       {
@@ -245,6 +247,7 @@ export const PROJECTS = [
   },
   {
     id: "novelnexus", name: "NovelNexus", short: "NovelNexus",
+    thumbnail:"https://res.cloudinary.com/dk41ykxsq/image/upload/v1785054180/ChatGPT_Image_Jul_26_2026_02_55_01_PM_hzjjif.png",
     type: "featured", color: "#5c1a3a", bg: "#f8e8f0",
     tagline: "Subscription-based library management system",
     desc: "NovelNexus is a subscription-based library management system built with PHP and Stripe. It handles member subscriptions, book borrowing, digital lending, and automated late fees designed for modern libraries transitioning to hybrid physical-digital collections.",
@@ -312,6 +315,7 @@ export const PROJECTS = [
     "id": "lspuportal",
     "name": "LSPU Portal",
     "short": "LSPU Portal",
+    thumbnail:"https://res.cloudinary.com/dk41ykxsq/image/upload/v1785054188/ChatGPT_Image_Jul_26_2026_02_18_11_PM_n9fem7.png",
     "type": "academic",
     "color": "#1a4d2e",
     "bg": "#f0f7f3",
@@ -381,6 +385,7 @@ export const PROJECTS = [
     short: "PrimeRoad",
     type: "academic",
     color: "#1a2a4a",
+    thumbnail:"https://res.cloudinary.com/dk41ykxsq/image/upload/v1785054975/ChatGPT_Image_Jul_26_2026_04_35_58_PM_aeug2j.png",
     bg: "#f0f4fa",
     demo: "https://prime-road-motors-g3.vercel.app/",
     tagline: "Premium car e-commerce & test drive platform",
@@ -493,6 +498,7 @@ export const PROJECTS = [
     "type": "academic",
     "color": "#2c3e7a",
     "bg": "#eef3fc",
+    thumbnail:"https://res.cloudinary.com/dk41ykxsq/image/upload/v1785054167/ChatGPT_Image_Jul_26_2026_02_22_22_PM_b0jpqi.png",
     "tagline": "Timed quiz game with dynamic scoring",
     "desc": "QuizWiz is a timed quiz game where players choose difficulty and number of questions, answer against the clock, and get scored based on speed, difficulty, and streak. Built with PHP, MongoDB Atlas, and Tailwind CSS as a group project for a web development course.",
     "tags": ["Tailwind", "PHP", "MongoDB Atlas", "Timed quiz", "Dynamic scoring", "Leaderboard", "Group project"],
@@ -543,6 +549,7 @@ export const PROJECTS = [
     id: "alpshop", name: "Alpshop", short: "Alpshop",
     type: "featured", color: "#2d5a3b", bg: "#eaf4e6",
     tagline: "Full-featured e-commerce platform",
+    thumbnail:'https://res.cloudinary.com/dk41ykxsq/image/upload/v1785054185/ChatGPT_Image_Jul_26_2026_03_00_55_PM_gy5bq7.png',
     desc: "Alpshop is my first full-stack project, built during my second year of college for a client who sells fashion items on Facebook. It's a complete e-commerce solution with product catalog, shopping cart, user authentication, order management, and payment gateway integration designed to help small fashion businesses start selling online.",
     tags: ["E-commerce", "First full-stack", "Fashion", "Product catalog", "Cart & checkout", "Payment gateway", "Order management"],
     Icon: HomeIcon,
@@ -601,6 +608,7 @@ export const PROJECTS = [
     "tags": ["PHP", "MySQL", "Bootstrap", "CRUD", "Student Records", "Dashboard Analytics", "Grade Management", "Learning Project"],
     "viewType": "desktop",
     "demo": "",
+    "thumbnail":"https://res.cloudinary.com/dk41ykxsq/image/upload/v1785054190/ChatGPT_Image_Jul_26_2026_02_20_45_PM_y44ots.png",
     "github": "https://github.com/CyrusUmali/osrs",
     "slides": [
       {
@@ -649,6 +657,7 @@ export const PROJECTS = [
     desc: "Cytdlp is a mobile app that lets you paste any video URL and download it in your chosen format — up to 4K MP4 or extracted MP3 audio. Built on a local Python/Flask backend bundled with yt-dlp, it supports YouTube, SoundCloud, Twitter, and thousands of other sites. Files save directly to your device storage with no cloud middleman.",
     tags: ["yt-dlp", "Flask", "Capacitor", "Android", "4K", "MP3", "YouTube", "Offline"],
     viewType: "mobile",
+    thumbnail:"https://res.cloudinary.com/dk41ykxsq/image/upload/v1785054189/ChatGPT_Image_Jul_26_2026_03_23_07_PM_bju4sm.png",
     github: "https://github.com/CyrusUmali/cytdlp",
     demo: "https://cyrusumali.github.io/cytdlp/",
     slides: [
@@ -684,6 +693,7 @@ export const PROJECTS = [
     name: "Contacts",
     short: "Contacts",
     type: "academic",
+    thumbnail:"https://res.cloudinary.com/dk41ykxsq/image/upload/v1785054166/ChatGPT_Image_Jul_26_2026_03_15_16_PM_x1xwdt.png",
     color: "#2563eb",
     bg: "#eff6ff",
     tagline: "Smart contact management powered by Flutter & Firebase",
@@ -766,6 +776,7 @@ export const PROJECTS = [
       "Vite"
     ],
     "viewType": "mobile",
+    thumbnail:"https://res.cloudinary.com/dk41ykxsq/image/upload/v1785054169/ChatGPT_Image_Jul_26_2026_02_44_16_PM_umfkkm.png",
     "github": "https://github.com/CyrusUmali/Quizziz",
     "demo": "https://quizziz-client-fsez.onrender.com/",
     "slides": [
@@ -841,6 +852,7 @@ export const PROJECTS = [
     short: "BulkQuil",
     type: "featured",
     color: "#2c3e66",
+    thumbnail:"https://res.cloudinary.com/dk41ykxsq/image/upload/v1785054172/ChatGPT_Image_Jul_26_2026_02_26_24_PM_kjytpw.png",
     bg: "#edf2fa",
     tagline: "Interactive EPUB cleaning and editing tool",
     desc: "BulkQuil is a React-based EPUB editor built to solve a specific problem residual HTML elements left behind by webtoepub tools that still get read by text-to-speech apps. The app provides an interactive interface where you can preview EPUB pages, click on unwanted elements, and remove similar elements across the entire book. These selections become rules that automatically apply to other pages. You can also edit CSS, change covers, and batch replace text.",
@@ -896,7 +908,9 @@ export const PROJECTS = [
 
   {
     id: "aicrop", name: "Agritrack AI", short: "Agritrack AI",
+    property:"https://res.cloudinary.com/dk41ykxsq/image/upload/v1785054184/ChatGPT_Image_Jul_26_2026_02_15_40_PM_urulha.png",
     type: "ml",
+    thumbnail:"https://res.cloudinary.com/dk41ykxsq/image/upload/v1785054172/ChatGPT_Image_Jul_26_2026_03_11_34_PM_gti3hh.png",
     color: "#2b6e4f", bg: "#eaf8f0",
     tagline: "ML-powered crop recommendation for San Pablo City farmers",
     desc: "Agritrack AI is a machine learning system trained on real soil data from farm fields across San Pablo City. Using Random Forest (the best-performing model among multiple algorithms tested), it recommends optimal crops based on environmental parameters helping farmers make data-driven planting decisions with 85%+ accuracy.",
