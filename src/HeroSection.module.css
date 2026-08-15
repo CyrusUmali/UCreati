@@ -42,12 +42,38 @@
   transition: padding 0.3s ease, background 0.3s ease;
 }
 .navLogo { display: flex; align-items: center; gap: 10px; }
-.navLogoMark {
+/* .navLogoMark {
   width: 28px; height: 28px;
   background: var(--primary);
   transform: rotate(45deg);
   transition: transform 0.3s ease, background 0.2s ease;
+} */
+
+
+
+.navLogoMark {
+  display: inline-block;
+  width: 28px;
+  height: 28px;
+  background: var(--primary);
+  transition: transform 0.3s ease, background 0.2s ease;
+
+  -webkit-mask-image: url("/logo.png");
+  mask-image: url("/logo.png");
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  -webkit-mask-position: center;
+  mask-position: center;
+  -webkit-mask-size: contain;
+  mask-size: contain;
 }
+
+
+
+
+
+
+
 .navLogo:hover .navLogoMark {
   transform: rotate(90deg);
 }
@@ -351,7 +377,7 @@
   transition: all 0.3s ease;
 }
 .mobMenu span {
-  display: block;
+  display: flex;
   width: 22px; height: 2px;
   background: var(--ink); border-radius: 2px;
   transition: all 0.3s ease;
@@ -508,6 +534,5 @@
     padding-top: 5rem; padding-bottom: 2rem;
     min-height: 100svh;
     justify-content: center; align-items: center;
-  }
-  .mobMenu { display: flex; }
+  } 
 }

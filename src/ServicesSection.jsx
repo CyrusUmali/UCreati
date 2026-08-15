@@ -10,7 +10,7 @@ import {
 import ServicesSVG from "./svg-bg/ServicesSVG";
 import "./ServicesSection.css";
 
-const CARDS = [
+const CARDS = [ 
   {
     icon: <IconCode size={18} />,
     title: "Front-End Engineering",

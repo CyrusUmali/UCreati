@@ -18,7 +18,7 @@ export default function HeroSection() {
   return (
     <section className={styles.hero}>
       <HeroSVG />
-      <BorderSnake containerRef={heroRef} color="#3B6D11" />
+      <BorderSnake containerRef={heroRef} color="var(--primary)" />
       <div className={styles.accentLine} />
  
       <div className={styles.heroInner}>

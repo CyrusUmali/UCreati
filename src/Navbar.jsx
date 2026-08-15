@@ -1,6 +1,8 @@
 import { useState, useEffect, useRef } from "react";
 import styles from "./Navbar.module.css";
 
+import ThemeSwitcher from "./ThemeSwitcher";
+
 const NAV_LINKS = [
   { label: "About", href: "#about", section: "about" },
   { label: "Work", href: "#works", section: "works" },
@@ -70,9 +72,11 @@ export default function Navbar() {
       >
         {/* Logo */}
         <div className={styles.navLogo}>
-          <img src="./logo.png" className={styles.navLogoMark} alt="" />
+          <span className={styles.navLogoMark} aria-hidden="true" />
           <span className={styles.navLogoText}>UCreati</span>
         </div>
+
+
 
         {/* Desktop links */}
         <ul className={styles.navLinks}>
@@ -88,20 +92,35 @@ export default function Navbar() {
           ))}
         </ul>
 
-        {/* Desktop CTA */}
-        <a href="#contact" className={styles.navCta}>Let's Talk</a>
+        <div style={{ display: "flex", alignItems: "center", gap: "1rem" }}>
+  <div className={styles.themeDesktop}>
+    <ThemeSwitcher />
+  </div>
+  {/* Desktop CTA */}
+  <a href="#contact" className={styles.navCta}>Let's Talk</a>
+</div>
 
-        {/* Hamburger */}
-        <button
-          className={`${styles.mobMenu}${menuOpen ? ` ${styles.isOpen}` : ""}`}
-          aria-label={menuOpen ? "Close menu" : "Open menu"}
-          aria-expanded={menuOpen}
-          onClick={() => setMenuOpen((o) => !o)}
-        >
-          <span className={`${styles.bar} ${styles.bar1}`} />
-          <span className={`${styles.bar} ${styles.bar2}`} />
-          <span className={`${styles.bar} ${styles.bar3}`} />
-        </button>
+
+
+<div className={styles.navRight} >
+  <div className={styles.themeMobile}>
+    <ThemeSwitcher />
+  </div>
+  <button
+    className={`${styles.mobMenu}${menuOpen ? ` ${styles.isOpen}` : ""}`}
+    aria-label={menuOpen ? "Close menu" : "Open menu"}
+    aria-expanded={menuOpen}
+    onClick={() => setMenuOpen((o) => !o)}
+  >
+    <span className={`${styles.bar} ${styles.bar1}`} />
+    <span className={`${styles.bar} ${styles.bar2}`} />
+    <span className={`${styles.bar} ${styles.bar3}`} />
+  </button>
+</div>
+
+
+
+
       </header>
 
       {/* Overlay backdrop */}
@@ -133,6 +152,8 @@ export default function Navbar() {
               </li>
             ))}
           </ul>
+
+          {/* <ThemeSwitcher /> */}
 
           <a href="#contact" className={styles.mobCta} onClick={closeMenu}>
             Let's Talk

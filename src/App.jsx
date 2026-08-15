@@ -9,6 +9,7 @@ import Navbar from "./Navbar";
 import ServiceBridge from "./ServiceBridge";
 import WorksDivider from "./components/WorksDivider";
 import { PROJECTS } from "./js/data";
+import { ThemeProvider } from "./ThemeContext";
 
 export default function App() {
   const [activeType, setActiveType] = useState(
@@ -16,7 +17,7 @@ export default function App() {
   );
 
   return (
-    <>
+    <ThemeProvider>
       {/* <BorderSnake /> */}
       <Navbar />
       <HeroSection />
@@ -26,16 +27,16 @@ export default function App() {
         activeType={activeType}
         onTypeChange={setActiveType}
       />
-      
+
       <WorksSection
-  activeType={activeType}
-  onTypeChange={setActiveType}
-/>
+        activeType={activeType}
+        onTypeChange={setActiveType}
+      />
       <ServiceBridge />
       <ServicesSection />
       <ContactSection />
 
       <ScrollControls />
-    </>
+    </ThemeProvider>
   );
 }

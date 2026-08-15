@@ -1,14 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import { IconArrowNarrowRight } from "@tabler/icons-react";
 import "./ServiceBridge.css";
-
-const t = {
-  surface:  "#f0f3ee",
-  border:   "#c8d4c8",
-  primary:  "#3b6d11",
-  primaryD: "#27500a",
-};
-
+ 
 // Same rounded-diamond ("squircle") path used in the works-divider accents.
 const DIAMOND_FILL_D =
   "M197,376L123,302c-11-11-11-29,0-40L197,188c11-11,29-11,40,0L311,262c11,11,11,29,0,40L237,376C226,387,208,387,197,376z";
@@ -69,12 +62,12 @@ export default function ServiceBridge() {
           viewBox="0 0 1100 280"
           preserveAspectRatio="xMidYMid slice"
           xmlns="http://www.w3.org/2000/svg"
-        >
-          <line x1="450" y1="0" x2="450" y2="280" stroke={t.primary} strokeWidth="0.5" opacity="0.07" />
-          <line x1="0" y1="140" x2="1100" y2="140" stroke={t.primary} strokeWidth="0.5" opacity="0.07" />
+        > 
+          <line x1="450" y1="0" x2="450" y2="280" stroke="var(--primary)" strokeWidth="0.5" opacity="0.07" />
+          <line x1="0" y1="140" x2="1100" y2="140" stroke="var(--primary)" strokeWidth="0.5" opacity="0.07" />
 
           <ellipse cx="980" cy="40" rx="120" ry="120"
-            fill="none" stroke={t.primary} strokeWidth="0.5" opacity="0"
+            fill="none" stroke="var(--primary)" strokeWidth="0.5" opacity="0"
             style={{ transformOrigin: "980px 40px", animation: "trailFade 6s ease-out 2s infinite" }} />
         </svg>
 
@@ -88,8 +81,8 @@ export default function ServiceBridge() {
             transform: "rotate(20deg)",
             pointerEvents: "none",
           }}
-          fill={t.surface}
-          stroke={t.primary}
+          fill="var(--surface)"
+          stroke="var(--primary)"
           groupClass="anim-diamond-group-1"
           fillClass="anim-fill-pulse-2"
           outlineClass="anim-outline-2"
@@ -104,8 +97,8 @@ export default function ServiceBridge() {
             transform: "rotate(-12deg)",
             pointerEvents: "none",
           }}
-          fill={t.border}
-          stroke={t.primary}
+          fill="var(--border)"
+          stroke="var(--primary)"
           groupClass="anim-diamond-group-2"
           fillClass="anim-fill-pulse-1"
           outlineClass="anim-outline-1"
@@ -120,8 +113,8 @@ export default function ServiceBridge() {
             transform: "translateY(-50%) rotate(8deg)",
             pointerEvents: "none",
           }}
-          fill={t.primary}
-          stroke={t.primary}
+          fill="var(--primary)"
+          stroke="var(--primary)"
           groupClass="anim-diamond-group-5"
           fillClass="anim-fill-pulse-3"
           outlineClass="anim-outline-1"
@@ -137,7 +130,7 @@ export default function ServiceBridge() {
               What I Bring
               <span className="sb-eline" />
             </div>
-
+ 
             <h2 className="sb-heading">
               <span className="sb-heading-wipe">I build things</span>{" "}
               <em className="sb-heading-outline">

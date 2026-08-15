@@ -7,7 +7,8 @@ function BorderSnake({
   spacing = 24,
   speed = 0.8,
   baseSize = 16,
-  color = "#3B6D11",
+  // color = "#3B6D11",
+  color = "var(--primary)",
   zIndex = 350,
   containerRef, 
 }) {

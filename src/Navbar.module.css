@@ -29,7 +29,27 @@
 
   /* ── Logo ── */
   .navLogo { display: flex; align-items: center; gap: 0.5rem; }
-  .navLogoMark { width: 60px; height: 60px; flex-shrink: 0; }
+  
+
+
+  .navLogoMark {
+    display: inline-block;
+    width: 60px;
+    height: 60px;
+    background: var(--primary);
+    transition: transform 0.3s ease, background 0.2s ease;
+  
+    -webkit-mask-image: url("/logo.png");
+    mask-image: url("/logo.png");
+    -webkit-mask-repeat: no-repeat;
+    mask-repeat: no-repeat;
+    -webkit-mask-position: center;
+    mask-position: center;
+    -webkit-mask-size: contain;
+    mask-size: contain;
+  }
+
+
   .navLogoText {
     font-size: 17px; font-weight: 800;
     color: var(--ink); letter-spacing: 0.1em;
@@ -89,7 +109,7 @@
     z-index: 300; width: 36px; height: 36px;
   }
   .bar {
-    display: block;
+    display: flex;
     width: 22px; height: 2px;
     background: var(--ink);
     border-radius: 2px;
@@ -180,7 +200,7 @@
   }
 
   .mobCta {
-    display: block;
+    display: flex;
     text-align: center;
     font-size: 12px; font-weight: 700;
     color: var(--ink, #111); text-decoration: none;
@@ -194,18 +214,44 @@
     background: var(--primary-p, rgba(0,0,0,0.04));
   }
 
+  .navRight{
+    display: none; 
+  }
+
+
+  /* ── Theme switcher visibility ── */
+.themeDesktop { display: inline-flex; }
+.themeMobile { display: none; }
+
+@media (max-width: 640px) {
+  .themeDesktop { display: none; }
+  .themeMobile { display: inline-flex; }
+}
+
   /* ── Responsive ── */
   @media (max-width: 900px) {
     .navbar { padding: 1.5rem 2rem; }
     .scrolled { padding: 1rem 2rem; }
     .navLinks { gap: 1.5rem; }
+
+   
   }
   @media (max-width: 640px) {
     .navLinks, .navCta { display: none; }
     .navbar { padding: 1.25rem 1.5rem; }
     .scrolled { padding: 1rem 1.5rem; }
-    .mobMenu { display: flex; }
-    .mobNav, .mobOverlay { display: block; }
+    .mobMenu { display: flex;   
+
+    }
+
+    .navRight{
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-direction: row ;
+    }
+ 
+    .mobNav, .mobOverlay { display: flex; }
   }
 
   @media (prefers-reduced-motion: reduce) {
