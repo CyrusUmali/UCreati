@@ -6,7 +6,7 @@ const ThemeContext = createContext(null);
 
 export function ThemeProvider({ children }) {
   const [themeKey, setThemeKey] = useState(
-    () => localStorage.getItem("theme") || "sage"
+    () => localStorage.getItem("theme") || "mono"
   );
 
   useEffect(() => {

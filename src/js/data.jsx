@@ -259,7 +259,7 @@ export const PROJECTS = [
         label: "Landing Page",
         desc: "Hero section introducing NovelNexus subscription plans, features, and call-to-action for new members.",
         hue: "330deg", screenLabel: "NovelNexus · Landing",
-        image: "https://res.cloudinary.com/dk41ykxsq/image/upload/v1781756214/novelnexus_jij9hy.png",
+        image: "https://res.cloudinary.com/dk41ykxsq/image/upload/v1787824251/novelnexus_a3vugq.png",
       },
       {
         label: "Landing Page · Book Showcase",
@@ -399,7 +399,7 @@ export const PROJECTS = [
         desc: "Hero section showcasing featured vehicles with a clean, premium design that reflects the brand's luxury positioning.",
         hue: "210deg",
         screenLabel: "Prime Road · Home",
-        image: "https://res.cloudinary.com/dk41ykxsq/image/upload/v1781757131/primeroad_p9af6t.png",
+        image: "https://res.cloudinary.com/dk41ykxsq/image/upload/v1787826794/3bf86664-7a79-4de4-908f-549631d8f315.png",
       },
       {
         label: "Featured Vehicles",
@@ -560,37 +560,37 @@ export const PROJECTS = [
         label: "Landing Page",
         desc: "Hero section showcasing featured fashion items, brand story, and call-to-action for new shoppers.",
         hue: "140deg", screenLabel: "Alpshop · Landing",
-        image: "https://res.cloudinary.com/dk41ykxsq/image/upload/v1781756434/alpshop_wk2ofl.png",
+        image: "https://res.cloudinary.com/dk41ykxsq/image/upload/v1787824433/alpshp_obdf7b.png",
       },
       {
         label: "Product Preview",
         desc: "Quick view of fashion item details price, variants (size/color), and add-to-cart option.",
         hue: "25deg", screenLabel: "Alpshop · Product Preview",
-        image: "https://res.cloudinary.com/dk41ykxsq/image/upload/v1781756427/alpshop_1_uzk3od.png",
+        image: "https://res.cloudinary.com/dk41ykxsq/image/upload/v1787824591/b933e551-fb43-4971-8944-ea59dd801c1d.png",
       },
       {
         label: "Empty Cart + Login Prompt",
         desc: "Shopping cart page showing empty state prompts users to log in to view and manage their cart items.",
         hue: "200deg", screenLabel: "Alpshop · Empty Cart",
-        image: "https://res.cloudinary.com/dk41ykxsq/image/upload/v1781756426/alpshop_2_xfovvp.png",
+        image: "https://res.cloudinary.com/dk41ykxsq/image/upload/v1787824666/b411cbd1-1cf8-436c-9ff4-72196e9f176b.png",
       },
       {
         label: "Login Page",
         desc: "Customer authentication gateway sign in or create an account to start shopping.",
         hue: "300deg", screenLabel: "Alpshop · Login",
-        image: "https://res.cloudinary.com/dk41ykxsq/image/upload/v1781756426/alpshop_3_km40ha.png",
+        image: "https://res.cloudinary.com/dk41ykxsq/image/upload/v1787824854/ca19c04e-f47b-48cf-b95e-94cf11fe19e4.png",
       },
       {
         label: "Shop Categories & New Arrivals",
         desc: "Browse by fashion category (tops, bottoms, dresses, etc.) plus a banner highlighting newly added items.",
         hue: "35deg", screenLabel: "Alpshop · Categories",
-        image: "https://res.cloudinary.com/dk41ykxsq/image/upload/v1781756432/alpshop_4_mqr9rb.png",
+        image: "https://res.cloudinary.com/dk41ykxsq/image/upload/v1787825035/012981e9-a588-476b-9ac0-f572f7009d95.png",
       },
       {
         label: "All Products View",
         desc: "Complete catalog grid showing all available fashion items with filters and sorting options.",
         hue: "150deg", screenLabel: "Alpshop · All Products",
-        image: "https://res.cloudinary.com/dk41ykxsq/image/upload/v1781756434/alpshop_5_p0weeq.png",
+        image: "https://res.cloudinary.com/dk41ykxsq/image/upload/v1787824904/13da629c-68c7-4a35-8532-833081db9cd3.png",
       },
     ],
   },
@@ -713,7 +713,7 @@ export const PROJECTS = [
         desc: "Authentication gateway sign in with email and password to access your saved contacts.",
         hue: "220deg",
         screenLabel: "Contacts · Login",
-        image: "https://res.cloudinary.com/dk41ykxsq/image/upload/v1781756541/contacts_vxu7he.jpg",
+        image: "https://res.cloudinary.com/dk41ykxsq/image/upload/v1787825753/8f07b57b-502b-4d25-aed6-7f707a386bc6.png",
       },
 
 
@@ -722,35 +722,28 @@ export const PROJECTS = [
         desc: "New user registration sign up with email, password, and profile details to start managing contacts.",
         hue: "260deg",
         screenLabel: "Contacts · Sign Up",
-        image: "https://res.cloudinary.com/dk41ykxsq/image/upload/v1781756544/contacts_3_hsv0j3.jpg",
+        image: "https://res.cloudinary.com/dk41ykxsq/image/upload/v1787825794/694dc6a4-da1a-40ef-a695-9205e240e32f.png",
       },
       {
         label: "Add Contact Page",
         desc: "Create new contacts by entering name, phone number, email, address, and optional profile photo.",
         hue: "200deg",
         screenLabel: "Contacts · Add Contact",
-        image: "https://res.cloudinary.com/dk41ykxsq/image/upload/v1781756546/contacts_5_vaollm.jpg",
-      },
-      {
-        label: "Add Contact (Prefilled Data)",
-        desc: "Contact creation form with example data filled in demonstrates fields like name, phone, email, and notes.",
-        hue: "240deg",
-        screenLabel: "Contacts · Add with Data",
-        image: "https://res.cloudinary.com/dk41ykxsq/image/upload/v1781756546/contacts_5_vaollm.jpg",
-      },
+        image: "https://res.cloudinary.com/dk41ykxsq/image/upload/v1787825879/5e29b9ff-505e-4651-8fb5-66b4fa98395a.png",
+      }, 
       {
         label: "All Contacts View",
         desc: "Complete contact list with search bar, filter options, and sorting by name or date added.",
         hue: "180deg",
         screenLabel: "Contacts · Contact List",
-        image: "https://res.cloudinary.com/dk41ykxsq/image/upload/v1781756543/contacts_2_tfbyyg.jpg",
+        image: "https://res.cloudinary.com/dk41ykxsq/image/upload/v1787826062/d80c6fe7-376a-4941-a131-e96cbecaed89.png",
       },
       {
         label: "Upcoming Birthdays",
         desc: "Smart view showing contacts with upcoming birthdays never miss a friend's or client's special day.",
         hue: "300deg",
         screenLabel: "Contacts · Birthdays",
-        image: "https://res.cloudinary.com/dk41ykxsq/image/upload/v1781756545/contacts_4_httyuo.jpg",
+        image: "https://res.cloudinary.com/dk41ykxsq/image/upload/v1787826161/82f46da0-b064-4772-a027-2be67f6d72fb_x0mo2v.png",
       },
 
     ],
@@ -761,7 +754,7 @@ export const PROJECTS = [
     "id": "quizapp",
     "name": "Quiz Game",
     "short": "Quiz",
-    "type": "academic",
+    "type": "featured",
     "color": "#7c3aed",
     "bg": "#ede9fe",
     "tagline": "Full-stack quiz platform with React, Node.js, MySQL & Google Auth",
@@ -778,7 +771,7 @@ export const PROJECTS = [
     "viewType": "mobile",
     thumbnail:"https://res.cloudinary.com/dk41ykxsq/image/upload/v1785054169/ChatGPT_Image_Jul_26_2026_02_44_16_PM_umfkkm.png",
     "github": "https://github.com/CyrusUmali/Quizziz",
-    "demo": "https://quizziz-client-fsez.onrender.com/",
+    // "demo": "https://quizziz-client-fsez.onrender.com/",
     "slides": [
       {
         "label": "Home & Authentication",
@@ -792,7 +785,7 @@ export const PROJECTS = [
         "desc": "New user registration form with email, password, and name fields. Google OAuth also available as an alternative sign-up method.",
         "hue": "280deg",
         "screenLabel": "Quiz · Sign Up",
-        "image": "https://res.cloudinary.com/dk41ykxsq/image/upload/v1781955652/Annotation_2026-06-20_181441_uvhhxs.png"
+        "image": "https://res.cloudinary.com/dk41ykxsq/image/upload/v1787825401/e723bdc5-085c-4c4e-9a3d-6689148bb399.png"
       },
       {
         "label": "Login Page",
@@ -813,7 +806,7 @@ export const PROJECTS = [
         "desc": "Browse and select from available quiz subjects. Each quiz displays its title, category, and question count.",
         "hue": "200deg",
         "screenLabel": "Quiz · Select Subject",
-        "image": "https://res.cloudinary.com/dk41ykxsq/image/upload/v1781955653/Annotation_2026-06-20_192744_r4b23q.png"
+        "image": "https://res.cloudinary.com/dk41ykxsq/image/upload/v1787825263/af9f316f-97e4-4b08-a8db-87b72ba046b4.png"
       },
       {
         "label": "Answering Questions",
