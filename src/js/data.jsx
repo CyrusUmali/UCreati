@@ -750,6 +750,67 @@ export const PROJECTS = [
   },
 
 
+
+  {
+    id: "swipeclean",
+    name: "SwipeClean",
+    short: "SwipeClean",
+    type: "featured",
+    thumbnail: "https://res.cloudinary.com/dk41ykxsq/image/upload/v1797672363/SwipeClean_Gallery_Cleaning_App_Mockup_zwdbyi.png",
+    color: "#E8590C",
+    bg: "#FDEBDD",
+    tagline: "Clean your gallery one swipe at a time, built with Flutter",
+    desc: "SwipeClean is a gallery cleaner for Android built with Flutter. Swipe right to keep a photo, left to delete it, or up to sort it later. It finds duplicate and blurry photos, lets you share a photo before deciding, and keeps deleted items for 7 days so nothing is lost by accident. Everything runs on the device and nothing is uploaded.",
+    tags: [
+      "Flutter",
+      "Dart",
+      "Mobile App",
+      "Gallery Cleaner",
+      "On-device Processing"
+    ],
+    viewType: "mobile",
+    
+    demo: "https://cyrusumali.github.io/SwipeCleanW/",
+    github: "https://github.com/CyrusUmali/SwipeCleanW",
+    slides: [
+      {
+        label: "Home View",
+        desc: "The swipe deck with daily progress, plus the expandable Tools panel for finding duplicates and blurry photos.",
+        hue: "20deg",
+        screenLabel: "SwipeClean · Home",
+        image: "https://res.cloudinary.com/dk41ykxsq/image/upload/v1797671518/f908635f-e708-4810-8feb-055976eb178e_en2s36.jpg",
+      },
+      {
+        label: "Filter Screen",
+        desc: "Narrow the deck by folder, media type, date range, or sort order, including random, newest, oldest and largest.",
+        hue: "40deg",
+        screenLabel: "SwipeClean · Filter",
+        image: "https://res.cloudinary.com/dk41ykxsq/image/upload/v1797671518/01cc463b-a347-44ce-8b1c-456c348043d0_za6eyd.jpg",
+      },
+      {
+        label: "Settings Page",
+        desc: "Choose light, dark or black themes, pick an accent colour, set a daily goal, and turn haptic feedback and recovery copies on or off.",
+        hue: "150deg",
+        screenLabel: "SwipeClean · Settings",
+        image: "https://res.cloudinary.com/dk41ykxsq/image/upload/v1797671518/0597cc97-8bdb-476b-be90-7c358f9ea1f0_jpbo0q.jpg",
+      },
+      {
+        label: "Recently Deleted",
+        desc: "A 7-day safety net. Restore photos and videos you deleted by mistake, or delete them for good.",
+        hue: "10deg",
+        screenLabel: "SwipeClean · Recently Deleted",
+        image: "https://res.cloudinary.com/dk41ykxsq/image/upload/v1797671518/1058c61f-0a6f-4f3d-9bb3-95c3a237aab4_mfoxwl.jpg",
+      },
+      {
+        label: "Trash Bin",
+        desc: "Review everything you swiped left on, untick anything you want to keep, and delete it all in one tap with the space freed shown up front.",
+        hue: "0deg",
+        screenLabel: "SwipeClean · Trash",
+        image: "https://res.cloudinary.com/dk41ykxsq/image/upload/v1797671518/3ee417e7-8aa1-466a-9b49-ac985b6099d4_peg8ab.jpg",
+      },
+    ],
+  },
+
   {
     "id": "quizapp",
     "name": "Quiz Game",
