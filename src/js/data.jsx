@@ -811,6 +811,49 @@ export const PROJECTS = [
     ],
   },
 
+
+    {
+    id: "cytdlp",
+    name: "Cytdlp",
+    short: "Cytdlp",
+    type: "featured",
+    thumbnail: "https://res.cloudinary.com/dk41ykxsq/image/upload/v1797923776/Cytdlp_Video_Downloader_Showcase_vlggoy.png",
+    color: "#2C5B4B",
+    bg: "#E3EFE9",
+    tagline: "Save videos as MP4 or MP3 right on your phone, built with Flutter",
+    desc: "Cytdlp is a video downloader for Android built with Flutter. Paste a YouTube link or use the Share button, pick a quality, and save it as MP4 or MP3 into your Downloads folder. A floating bubble opens the download options over any app, and a Downloads tab keeps everything you've saved. yt-dlp and ffmpeg run inside the app itself, so there is no server and no account.",
+    tags: [
+      "Flutter",
+      "Dart",
+      "Kotlin",
+      "yt-dlp",
+      "FFmpeg",
+      "Mobile App",
+      "On-device Processing"
+    ],
+    viewType: "mobile",
+
+    demo: "https://cytdlp-video-downloader.vercel.app/",
+    github: "https://github.com/CyrusUmali/Cytdlp-Flutter",
+    slides: [
+      {
+        label: "Home View",
+        desc: "Paste a link, fetch the video details, then choose video or audio and a quality before downloading, with live progress underneath.",
+        hue: "150deg",
+        screenLabel: "Cytdlp · Home",
+        image: "https://res.cloudinary.com/dk41ykxsq/image/upload/v1797923474/48e0196d-c75b-491a-bf22-2ea11f1a5e14_yl2x59.jpg",
+      },
+      {
+        label: "Downloads Screen",
+        desc: "Every finished download in one list, with a thumbnail, file type and size. Open a file, remove it from the list, or delete it from your phone.",
+        hue: "20deg",
+        screenLabel: "Cytdlp · Downloads",
+        image: "https://res.cloudinary.com/dk41ykxsq/image/upload/v1797923474/862b1a35-777f-48d7-9ac4-2ebd2b6657ed_g4nfa8.jpg",
+      },
+    ],
+  },
+
+
   {
     "id": "quizapp",
     "name": "Quiz Game",
